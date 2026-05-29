@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RAG — Building Your Own Database Agent
 
 Coursework for the DeepLearning.AI course *Building Your Own Database Agent*.
@@ -15,3 +16,6 @@ copy .env.example .env   # then edit .env with your real keys
 ## Lessons
 
 - `lessons/l01_intro/` — human-based text execution (basic OpenAI call)
+=======
+# BasicDBLookUpRAG
+>>>>>>> 19cbde1fdc4c2d98b1a8750afc9e6b4e05ac8521
